@@ -1,0 +1,7 @@
+{
+  "name": "Glance",
+  "description": "Google Calendar events and Meet notifications in the GNOME top bar",
+  "uuid": "glance@martorana",
+  "version": 2,
+  "shell-version": ["45", "46", "47", "48"]
+}

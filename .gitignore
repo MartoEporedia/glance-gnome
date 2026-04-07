@@ -1,0 +1,20 @@
+# Ignore local user data and sensitive files
+.local/
+.data.json
+*.log
+
+# Ignore editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore build artifacts
+*.zip
+*.tar.gz
+
+# Ignore temporary files
+.DS_Store
+Thumbs.db
+*~
+.cache/

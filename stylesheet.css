@@ -1,0 +1,137 @@
+/* Glance GNOME — stylesheet.css */
+
+/* ─── Panel badge ──────────────────────────────────────────────────────────── */
+
+.glance-badge {
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    background-color: #1a73e8;
+    border-radius: 8px;
+    padding: 0 5px;
+    margin-left: 2px;
+    min-width: 16px;
+}
+
+/* ─── Menu header ──────────────────────────────────────────────────────────── */
+
+.glance-header-label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.glance-icon-btn {
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.glance-icon-btn:hover {
+    background-color: rgba(255,255,255,0.12);
+}
+
+/* ─── Upcoming Meet cards ──────────────────────────────────────────────────── */
+
+.glance-meet-icon {
+    color: #1a73e8;
+    margin-right: 8px;
+}
+
+.glance-upcoming-title {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.glance-upcoming-meta {
+    font-size: 11px;
+    color: rgba(255,255,255,0.6);
+}
+
+.glance-join-btn {
+    background-color: #1a73e8;
+    color: white;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.glance-join-btn:hover {
+    background-color: #1557b0;
+}
+
+/* ─── Events list ──────────────────────────────────────────────────────────── */
+
+.glance-scroll-item {
+    padding: 0;
+}
+
+.glance-scroll {
+    max-height: 320px;
+    min-width: 340px;
+}
+
+.glance-events-box {
+    padding: 4px 0;
+}
+
+.glance-event-item {
+    padding: 6px 16px;
+    border-radius: 0;
+}
+
+.glance-event-item.current {
+    border-left: 3px solid #1a73e8;
+}
+
+.glance-event-item.past {
+    opacity: 0.5;
+}
+
+.glance-event-time {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    min-width: 44px;
+    margin-right: 10px;
+}
+
+.glance-event-title {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.glance-event-meta {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+}
+
+.glance-meet-link {
+    font-size: 11px;
+    color: #8ab4f8;
+    margin-top: 2px;
+}
+
+/* ─── All-day badge ────────────────────────────────────────────────────────── */
+
+.glance-allday-badge {
+    font-size: 10px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ─── Empty state ──────────────────────────────────────────────────────────── */
+
+.glance-empty {
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    padding: 16px;
+    text-align: center;
+}
+
+/* ─── Footer ───────────────────────────────────────────────────────────────── */
+
+.glance-footer {
+    font-size: 10px;
+    color: rgba(255,255,255,0.35);
+}
